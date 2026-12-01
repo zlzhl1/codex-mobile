@@ -1,0 +1,6 @@
+{
+  "port": 18765,
+  "defaultCwd": "D:/Projects",
+  "tailnetHost": "your-pc.your-tailnet.ts.net",
+  "codexExecutable": "C:/path/to/Codex/app/resources/codex.exe"
+}

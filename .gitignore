@@ -1,0 +1,23 @@
+data/
+.protocol/
+.protocol-full/
+node_modules/
+.npm-cache/
+*.log
+*.pid
+
+# Machine-specific configuration and deployment notes.
+/config.json
+/使用说明.md
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.DS_Store
+Thumbs.db
